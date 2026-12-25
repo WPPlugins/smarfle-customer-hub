@@ -1,0 +1,126 @@
+/* Smarfle customer hub: plain, follows the theme's fonts, colors and buttons. */
+.smarfle-hub-wrap {
+	--smarfle-line: rgba(127, 127, 127, 0.35);
+	max-width: 640px;
+}
+.smarfle-hub {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+.smarfle-hub p,
+.smarfle-hub h3 {
+	margin: 0;
+}
+.smarfle-hub [hidden] {
+	display: none !important;
+}
+.smarfle-hub__buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+.smarfle-hub__button {
+	cursor: pointer;
+	font: inherit;
+	text-decoration: none;
+	display: inline-block;
+}
+.smarfle-hub__button:not(.wp-element-button),
+.smarfle-hub__send:not(.wp-element-button) {
+	padding: 10px 16px;
+	border: 1px solid currentColor;
+	border-radius: 6px;
+	background: transparent;
+	color: inherit;
+}
+.smarfle-hub__button[aria-pressed="true"] {
+	outline: 2px solid currentColor;
+	outline-offset: 2px;
+}
+.smarfle-hub__panel {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	padding: 16px;
+	border: 1px solid var(--smarfle-line);
+	border-radius: 8px;
+}
+.smarfle-hub__label,
+.smarfle-hub__field label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 4px;
+}
+.smarfle-hub__row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+.smarfle-hub__input {
+	box-sizing: border-box;
+	flex: 1 1 220px;
+	width: 100%;
+	max-width: 100%;
+	padding: 10px 12px;
+	border: 1px solid var(--smarfle-line);
+	border-radius: 6px;
+	font: inherit;
+	background: transparent;
+	color: inherit;
+}
+.smarfle-hub__row .smarfle-hub__input {
+	width: auto;
+}
+.smarfle-hub__send {
+	cursor: pointer;
+	font: inherit;
+}
+.smarfle-hub__plans {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+.smarfle-hub__plan {
+	display: flex;
+	gap: 8px;
+	align-items: flex-start;
+	padding: 8px 10px;
+	border: 1px solid var(--smarfle-line);
+	border-radius: 6px;
+	cursor: pointer;
+}
+.smarfle-hub__plan input {
+	margin-top: 4px;
+}
+.smarfle-hub__note {
+	font-size: 0.85em;
+	opacity: 0.8;
+}
+.smarfle-hub__notice,
+.smarfle-hub__status:not(:empty) {
+	font-weight: 600;
+}
+.smarfle-hp {
+	position: absolute !important;
+	left: -9999px !important;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}
+.smarfle-credit {
+	margin: 8px 0 0;
+	font-size: 0.8em;
+	opacity: 0.75;
+}
+.smarfle-editor-note {
+	padding: 12px 16px;
+	border: 1px dashed #c3c4c7;
+	border-radius: 6px;
+	background: #f6f7f7;
+	color: #1e1e1e;
+	font-size: 14px;
+}
+.smarfle-editor-note p {
+	margin: 0 0 4px;
+}

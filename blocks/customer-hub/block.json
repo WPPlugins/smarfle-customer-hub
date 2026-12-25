@@ -1,0 +1,22 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "smarfle/customer-hub",
+	"version": "1.0.0",
+	"title": "Smarfle customer hub",
+	"category": "widgets",
+	"icon": "groups",
+	"description": "Pay your invoice, Customer login, Join our maintenance plan and Refer a friend buttons, from your Smarfle account.",
+	"keywords": [ "pay invoice", "customer portal", "maintenance plan", "referral", "smarfle" ],
+	"textdomain": "smarfle-customer-hub",
+	"attributes": {
+		"heading": { "type": "string", "default": "" },
+		"showPay": { "type": "boolean", "default": true },
+		"showLogin": { "type": "boolean", "default": true },
+		"showPlans": { "type": "boolean", "default": true },
+		"showRefer": { "type": "boolean", "default": true }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"editorScript": "smarfle-hub-editor",
+	"editorStyle": "smarfle-customer-hub"
+}
